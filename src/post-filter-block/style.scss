@@ -1,0 +1,121 @@
+/**
+ * Styles applied to both frontend and editor.
+ */
+
+.wp-block-create-block-post-filter-block .pfb-post-item{
+	border: solid 1px #e7e7e7;
+	padding: 20px 30px;
+	margin-bottom: 20px;
+}
+.wp-block-create-block-post-filter-block .pfb-post-item:last-child{
+	margin-bottom: 0;
+}
+.wp-block-create-block-post-filter-block .pfb-filter-wrapper{
+	margin-bottom: 20px;
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+.wp-block-create-block-post-filter-block .pfb-filter-select-wrapper{
+	width: 60%;
+	flex-shrink: 0;
+}
+
+.wp-block-create-block-post-filter-block .pfb-filter-select-wrapper .components-base-control{
+	width: 100%;
+}
+
+.wp-block-create-block-post-filter-block .pfb-filter-select-wrapper .components-select-control{
+	width: 100%;
+}
+
+.wp-block-create-block-post-filter-block .pfb-filter-select-wrapper .components-select-control__input{
+	width: 100%;
+}
+
+.wp-block-create-block-post-filter-block .pfb-total-records{
+	width: 40%;
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 5px;
+	font-size: 14px;
+}
+
+.wp-block-create-block-post-filter-block .pfb-count-text{
+	color: #666;
+}
+
+.wp-block-create-block-post-filter-block .pfb-count-number{
+	font-weight: bold;
+	color: #333;
+}
+
+.wp-block-create-block-post-filter-block span.pfb-difficulty-status{
+	padding: 4px 15px;
+    font-size: small;
+    font-weight: bold;
+    border-radius: 50px;
+	display: inline-block;
+}
+
+// Beginner - Green (easy/success)
+.wp-block-create-block-post-filter-block .pfb-difficulty-status.beginner {
+	background: #10b981; // Emerald green
+	color: #ffffff;
+}
+
+// Intermediate - Orange/Amber (moderate/warning)
+.wp-block-create-block-post-filter-block .pfb-difficulty-status.intermediate {
+	background: #f59e0b; // Amber/Orange
+	color: #ffffff;
+}
+
+// Advanced - Red (challenging/danger)
+.wp-block-create-block-post-filter-block .pfb-difficulty-status.advanced {
+	background: #ef4444; // Red
+	color: #ffffff;
+}
+
+.wp-block-create-block-post-filter-block .pfb-filter-select{
+	border: solid 1px #e7e7e7;
+	padding: 10px 10px;
+	width: 100%;
+}
+
+// Responsive design
+@media (max-width: 782px) {
+	.wp-block-create-block-post-filter-block .pfb-filter-wrapper {
+		flex-direction: column;
+		gap: 10px;
+	}
+
+	.wp-block-create-block-post-filter-block .pfb-filter-select-wrapper,
+	.wp-block-create-block-post-filter-block .pfb-total-records {
+		width: 100%;
+	}
+
+	.wp-block-create-block-post-filter-block .pfb-total-records {
+		justify-content: flex-start;
+	}
+
+	.wp-block-create-block-post-filter-block .pfb-post-item {
+		padding: 15px 20px;
+	}
+}
+
+// Error and loading states
+.wp-block-create-block-post-filter-block .pfb-error,
+.wp-block-create-block-post-filter-block .pfb-loading,
+.wp-block-create-block-post-filter-block .pfb-no-posts {
+	padding: 20px;
+	text-align: center;
+	color: #666;
+}
+
+.wp-block-create-block-post-filter-block .pfb-error {
+	color: #d63638;
+	background: #fcf0f1;
+	border-left: 4px solid #d63638;
+}
